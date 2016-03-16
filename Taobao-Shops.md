@@ -56,5 +56,5 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Japanese pens | | https://njltwh.taobao.com |
 | Protein | | https://shop108126736.taobao.com |
 | Speakers | Nice quality audio speakers | https://131488899.taobao.com |
-| Nuts + Bolts | Great Selection, very responsive, next day delivery (without asking), become 'VIP member' + free shipping w/ in 2 orders | https://bairuite.world.tmall.com/?spm=a220o.1000855.1997427133.d4918065.b6fTtd
-| Dehumidifier | Such Necessary | https://detail.tmall.com/item.htm?id=42634181438&toSite=main |
+| Nuts + Bolts | Great Selection, very responsive, next day delivery (without asking), become 'VIP member' + free shipping w/ in 2 orders | https://bairuite.world.tmall.com
+| Dehumidifier | Such Necessary | https://detail.tmall.com/item.htm?id=42634181438 |
