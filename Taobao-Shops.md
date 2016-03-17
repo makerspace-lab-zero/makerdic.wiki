@@ -11,6 +11,7 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | Hobby Shop | I get colours for painting 3D models from them | https://enlly.taobao.com |
+| Beautiful wood | | https://wood007.taobao.com/ |
 | Chemicals | Ethanol | https://shop125485757.taobao.com |
 | Plastic sheets | For laser cutting or vacuum forming, they can cut to size | https://shop124193320.taobao.com |
 | Dental supplies | Cheap vacuum forming machine, dremels etc | https://shop109258929.taobao.com |
