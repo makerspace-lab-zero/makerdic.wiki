@@ -17,3 +17,38 @@ as a spreadsheet (XLS), open a chat session with the seller using Aliwangwang, a
 will send back the spreadsheet with the prices for components listed. For components for which Chinese cloned
 versions exist it is wise to indicate whether the "imported" (进口) or "Chinese" (国产) version should be supplied.
 
+### Useful search terms:
+
+| Chinese | English |
+| --- | --- |
+| LED 点阵 | Led Matrix |
+| led 环 | Led ring |
+| 切磨套 | cutting sets (dremel etc) |
+| 路继电器 | relay |
+| 风扇 | cooling fan |
+| 镀锡线 | tinned wire |
+| 镊子 | tweezers |
+| 螺丝孔 usb | screw holes usb |
+| 橡胶脚垫 | rubber feet  |
+| 针 | pin (as in header) also p, as in 4p |
+| 长插针排 | long pin female header |
+| N95 电池 触片 | N95 battery contacts |
+| 按键 | button |
+| 七段数码管 LED | 7 segment display |
+| 表面贴装 | surface mount (also smd, smt) |
+| 开关 贴片轻触 | smd tact switch |
+| 开关 | switch |
+| 拨动开关 | toggle switch |
+| 香蕉插头 | banana plug |
+| 2.54mm 贴片排排 | 2.54mm smd connectors |
+| 步进电机 | stepper motor |
+| 步进电机轴空心的 双出 | stepper motor hollow shaft |
+| 货代 | freight forwarding |
+| 海绵 | sponge |
+| 釬 | solder (noun) |
+| 吸锡带吸 | desoldering wick |
+| 笔形 万用表 | pen multimeter |
+| led投光灯 | led flood light |
+| 电子管管座 | valve socket |
+| 测试 夹子 治具 | test fixture clamps |
+| micro usb 座 | micro usb socket |
