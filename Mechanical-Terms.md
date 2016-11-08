@@ -9,8 +9,8 @@
 | 车架 | automotive chassis |
 | 悬架 | suspension |
 | 转向器 | redirector |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| 变速器 | speed changer |
+| 板料冲压 | sheet metal parts |
+| 孔加工 | spot facing machining |
+| 车间 | workshop |
+| 工程技术人员 | engineer |
