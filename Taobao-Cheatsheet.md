@@ -19,7 +19,7 @@
 | 一个星期了| It's been a week.|
 | 需要发票吗？ | Do you need an invoice?|
 | 发票抬头写什么？ | What should be written as the buyer on the invoice? (Usually you provide a company full-name after the question)|
-| 需要发票吗？ | 
+| | Do you need an invoice?|
 
 Many electronics shops on Taobao offer a BOM order service. To make use of this, create a BOM for your project
 (if any components could benefit from clear identification, such as switches or connectors, it's a good idea to add pictures)
