@@ -11,11 +11,14 @@
 | 可以便宜点吗? | Can you reduce the price? |
 | 要10套 | I want 10 sets |
 | 包邮吗？ | Is it free shipping? |
-| 几天能到深圳？ |How long does it take for the parcel to arrive Shenzhen?|
+| 几天能到深圳？ | How long does it take for the parcel to arrive Shenzhen?|
 | 保修期多久？ | How long is the warranty period? |
 | 怎么保修？ | How to get the repair service? |
 | 有英文说明书吗？ | Does it have English instructions? |
 | 没收到货 | I don't get the parcel(s).|
+| 一个星期了| It's been a week.|
+| 需要发票吗？ | Do you need an invoice?|
+| 发票抬头写什么？ | What should be rewritten as the buyer? (usually to provide a company full-name)|
 
 Many electronics shops on Taobao offer a BOM order service. To make use of this, create a BOM for your project
 (if any components could benefit from clear identification, such as switches or connectors, it's a good idea to add pictures)
