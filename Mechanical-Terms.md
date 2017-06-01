@@ -14,4 +14,4 @@
 | 孔加工 | spot facing machining |
 | 车间 | workshop |
 | 工程技术人员 | engineer |
-| 不等角铝 | L-section aluminium |
+| 不等角铝 | unequal L-section aluminium |
