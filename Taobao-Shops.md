@@ -41,6 +41,8 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | DIY LED bulbs | | https://giesmile.taobao.com |
 | Battery clips | | https://canway.taobao.com |
 | Crystal oscillators | | https://shop106734442.taobao.com |
+| SMT nuts | | http://shop106118234.taobao.com |
+| |
 
 ### Tools
 | Shop Focus | Notes | URL |
