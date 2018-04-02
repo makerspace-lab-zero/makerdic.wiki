@@ -42,7 +42,7 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Battery clips | | https://canway.taobao.com |
 | Crystal oscillators | | https://shop106734442.taobao.com |
 | SMT nuts | | http://shop106118234.taobao.com |
-| |
+| LCD / OLED | Good selection of small LCD/OLED displays | http://shop73023976.taobao.com |  
 
 ### Tools
 | Shop Focus | Notes | URL |
