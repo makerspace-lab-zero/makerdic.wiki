@@ -55,7 +55,7 @@ versions exist it is wise to indicate whether the "imported" (进口) or "Chines
 | 步进电机轴空心的 双出 | stepper motor hollow shaft |
 | 货代 | freight forwarding |
 | 海绵 | sponge |
-| 釬 | solder (noun) |
+| 焊熔器 | solder (noun) |
 | 吸锡带吸 | desoldering wick |
 | 笔形 万用表 | pen multimeter |
 | led投光灯 | led flood light |
